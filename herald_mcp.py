@@ -1,6 +1,6 @@
 """Owner-scoped Herald MCP 2.0 + webhook events proof of concept (stdlib only).
 
-Run one bridge process per owner/HERALD_DIR. See README for local-only setup.
+Run one bridge process per owner/HERALD_DIR. See docs/mcp-bridge.md for local-only setup.
 No received text is executed, and events contain identifiers rather than text.
 """
 import argparse

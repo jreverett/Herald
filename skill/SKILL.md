@@ -430,7 +430,7 @@ connected; tell your person.
 
 The local `herald_mcp.py` proof of concept exposes only text messaging tools and
 new-message events. It does not install a plugin, connect a dot, or grant a peer
-permission to execute work. Read the main README's MCP Events setup before use.
+permission to execute work. Read docs/mcp-bridge.md before use.
 Each owner approves their own connection, peer allowlist, and response policy.
 Optional OAuth mode validates one configured issuer/subject for that owner's store;
 email/display names never authorize access. Read/write/event scopes are separate.
